@@ -9,9 +9,8 @@ const path = require("node:path");
 const nodeCrypto = require("node:crypto");
 
 const VIEW_TYPE = "vault-mesh-explorer";
-/* 출시 전 발급 키쌍의 공개키로 교체한다 (개인키는 오프라인 보관, 저장소 금지).
-   비어 있으면 어떤 키도 Pro로 인정하지 않는다 — 가짜 인증 방지. */
-const LICENSE_PUBLIC_KEY_PEM = "";
+/* 발급 키쌍의 공개키 (2026-12-17 발급, 개인키는 저장소 밖 오프라인 보관). */
+const LICENSE_PUBLIC_KEY_PEM = "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAeXRTaSYdmkxbYQW+Map2ijF3GScYHgnNVMThv+DxGeA=\n-----END PUBLIC KEY-----";
 
 const DEFAULT_SETTINGS = {
   externalVaults: [], // [{id, name, path}] — 현재 볼트 밖 폴더, 읽기 전용

@@ -6,5 +6,5 @@
     "test": "node --test test/mesh.test.js",
     "smoke": "node tools/build.js && node tools/smoke.js"
   },
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
