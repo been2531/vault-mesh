@@ -1,0 +1,22 @@
+/* Vault Mesh — Obsidian 테마 변수만 사용 (라이트/다크 자동) */
+.vault-mesh-explorer { padding: var(--size-4-3); }
+.vault-mesh-head { display: flex; align-items: center; gap: var(--size-4-2); }
+.vault-mesh-head h3 { margin: 0; flex: 1; }
+.vault-mesh-free-note {
+  color: var(--text-muted);
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: var(--size-4-2) var(--size-4-3);
+  font-size: var(--font-ui-small);
+}
+.vault-mesh-list { list-style: none; padding-left: 0; margin: var(--size-4-1) 0 var(--size-4-4); }
+.vault-mesh-list li { padding: 2px 0; }
+.vault-mesh-link { color: var(--text-accent); cursor: pointer; }
+.vault-mesh-link:hover { color: var(--text-accent-hover); text-decoration: underline; }
+.vault-mesh-path { color: var(--text-faint); font-size: var(--font-ui-smaller); }
+.vault-mesh-snippet { color: var(--text-muted); font-size: var(--font-ui-small); margin: 2px 0 6px; }
+.vault-mesh-search input[type="text"] { width: 100%; margin-bottom: var(--size-4-3); }
+.vault-mesh-hit { padding: var(--size-4-1) 0; border-bottom: 1px solid var(--background-modifier-border); }
+.vault-mesh-pre { white-space: pre-wrap; font-family: var(--font-text); }
+.vault-mesh-vaults-input { width: 100%; min-width: 320px; font-family: var(--font-monospace); }

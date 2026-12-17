@@ -1,0 +1,10 @@
+{
+  "name": "vault-mesh",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node --test test/mesh.test.js",
+    "smoke": "node tools/build.js && node tools/smoke.js"
+  },
+  "version": "0.1.0"
+}
